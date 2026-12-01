@@ -26,8 +26,6 @@ _You might think there's not much here yet, but look closer—the roots run deep
 
 <br />
 <br />
-<br />
-
 
 ### Synopsis
 
@@ -123,6 +121,17 @@ _You might think there's not much here yet, but look closer—the roots run deep
 
 <br />
 <br />
+<br />
+
+## Socials
+
+<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.png" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
+
+_Scan or click to view my links._
+
+<br />
+<br />
+<br />
 
 ## Index
 
@@ -132,10 +141,6 @@ _You might think there's not much here yet, but look closer—the roots run deep
 > **Only non-proprietary materials from 2023 onwards are listed here**.
 >
 > _Between 2016 and 2022, I didn't dare to publicly share my progress as a self-taught individual._
-
-<br />
-
-<a href="https://buymeacoffee.com/sylvain_io" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ### Working
 
@@ -210,6 +215,7 @@ _You might think there's not much here yet, but look closer—the roots run deep
 
 <br />
 <br />
+<br />
 
 ## Epilogue
 
@@ -218,3 +224,7 @@ _You might think there's not much here yet, but look closer—the roots run deep
 ![Milky Way appearing beyond Earth’s horizon by NASA astronaut Don Pettit](https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/milky-way-appearing-beyond-earths-horizon-by-nasa-astronaut-don-pettit.jpg)
 
 [Milky Way appearing beyond Earth’s horizon by NASA astronaut Don Pettit](https://www.nasa.gov/image-article/milky-way-on-the-horizon/), taken from the ISS, is the picture that has amazed me the most to this day and powerfully reminds me of where we live. I share this to encourage greater awareness of how connected and interdependent we are with every form of life on this [Pale Blue Dot](https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/).
+
+<br />
+<br />
+<br />
