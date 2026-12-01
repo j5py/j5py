@@ -212,7 +212,7 @@ _You might think there's not much here yet, but look closer—the roots run deep
 
 ### Socials
 
-<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.png" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
+<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.svg" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
 
 <sup>_Scan or click to view my links._</sup>
 
