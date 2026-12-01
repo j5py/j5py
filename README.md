@@ -25,7 +25,6 @@ _You might think there's not much here yet, but look closer—the roots run deep
 [Consultez les détails complets et structurés de mon parcours](https://github.com/j5py/j5py/blob/main/documents/portfolio-fr.md)
 
 <br />
-<br />
 
 ### Synopsis
 
@@ -123,26 +122,14 @@ _You might think there's not much here yet, but look closer—the roots run deep
 <br />
 <br />
 
-## Socials
-
-<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.png" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
-
-_Scan or click to view my links._
-
-<br />
-<br />
-<br />
-
 ## Index
 
-<br />
+### Working
 
 > [!NOTE]
 > **Only non-proprietary materials from 2023 onwards are listed here**.
 >
 > _Between 2016 and 2022, I didn't dare to publicly share my progress as a self-taught individual._
-
-### Working
 
 - Tips
     - [Web Development and Linux](https://github.com/j5py/notes/blob/main/see/facility-many-personal-webdevelopmentandlinux-en.md)
@@ -167,7 +154,14 @@ _Scan or click to view my links._
     - Virtualization
         - [File Transfer from a Windows Host to a Linux Virtual Machine](https://github.com/j5py/notes/blob/main/see/facility-vm-personal-filetransferfromhost-en.md)
 
+<br />
+
 ### Training
+
+> [!CAUTION]
+> **Any repository or link accessible from this GitHub account related to Offensive Cybersecurity is potentially impactful. Such resources should never be used outside of a controlled testing environment. They are intended solely for study and skill enhancement, thereby promoting the integrity of Information Systems**
+>
+> _Unless you are a Cybersecurity Professional acting preventively in a legal environment, you could put yourself in a reprehensible and potentially high-risk situation by acting inconsiderately. Be humble; any use engages your own responsibility._
 
 - Searches
     - Python
@@ -208,10 +202,13 @@ _Scan or click to view my links._
             - [Web Fundamentals](https://github.com/j5py/notes/blob/main/see/lesson-many-tryhackme-webfundamentals-en.txt)
             - [Pre Security](https://github.com/j5py/notes/blob/main/see/lesson-many-tryhackme-presecurity-en.txt)
 
-> [!CAUTION]
-> **Any repository or link accessible from this GitHub account related to Offensive Cybersecurity is potentially impactful. Such resources should never be used outside of a controlled testing environment. They are intended solely for study and skill enhancement, thereby promoting the integrity of Information Systems**
->
-> _Unless you are a Cybersecurity Professional acting preventively in a legal environment, you could put yourself in a reprehensible and potentially high-risk situation by acting inconsiderately. Be humble; any use engages your own responsibility._
+<br />
+
+### Socials
+
+<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.png" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
+
+_Scan or click to view my links._
 
 <br />
 <br />

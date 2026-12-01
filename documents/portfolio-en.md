@@ -6,6 +6,8 @@
 
 # Technological Journey
 
+> _You might be curious about the identifier_ `j5py`_, which draws inspiration from_ `js` _and_ `py` _for JavaScript and Python._
+
 [Back to Home](https://github.com/j5py) | [Version Française](https://github.com/j5py/j5py/blob/main/documents/portfolio-fr.md)
 
 
@@ -444,13 +446,14 @@ I possess an intuitive and synthetic ability that allows me to detect often invi
 <br />
 <br />
 
+[Top](#sylvain-demaimay) | [Home](https://github.com/j5py)
 
 Thanks for stopping by!
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/K3K21TOAP9)
+<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.png" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
 
-[Top](#sylvain-demaimay) | [Home](https://github.com/j5py) | [LinkedIn](https://www.linkedin.com/in/j5py/)
+_Scan or click to view my links._
 
-> _You might be curious about the identifier_ `j5py`_, which draws inspiration from_ `js` _and_ `py` _for JavaScript and Python._
-
+<br />
+<br />
 <br />

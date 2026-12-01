@@ -6,6 +6,8 @@
 
 # Parcours Technologique
 
+> _Vous pourriez être curieux quant à la signification de l'identifiant_ `j5py`_, qui s'inspire de_ `js` _et_ `py` _pour JavaScript et Python._
+
 [Retour à l'Accueil](https://github.com/j5py) | [English Version](https://github.com/j5py/j5py/blob/main/documents/portfolio-en.md)
 
 
@@ -443,13 +445,14 @@ Je dispose d'une capacité d'intuition et de synthèse me permettant de déceler
 <br />
 <br />
 
+[Haut](#sylvain-demaimay) | [Accueil](https://github.com/j5py)
 
 Merci de votre passage !
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/K3K21TOAP9)
+<a href="https://linktr.ee/sylvain_io" target="_blank"><img src="https://raw.githubusercontent.com/j5py/j5py/refs/heads/main/images/linktree_sylvain_io.png" alt="QR code Linktree" style="height: 200px !important; width: 200px !important;"></a>
 
-[Haut](#sylvain-demaimay) | [Accueil](https://github.com/j5py) | [LinkedIn](https://www.linkedin.com/in/j5py/) 
+_Scannez ou cliquez pour voir mes liens._
 
-> _Vous pourriez être curieux quant à la signification de l'identifiant_ `j5py`_, qui s'inspire de_ `js` _et_ `py` _pour JavaScript et Python._
-
+<br />
+<br />
 <br />
